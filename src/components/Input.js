@@ -14,7 +14,7 @@ const CustomInput = ({ label, ...props }) => {
           borderRadius: "10px",
           input: {
             color: "white",
-            padding: "8px 10px",   // 👈 height kam
+            padding: "8px 10px",   
             fontSize: "14px",
 
           },
